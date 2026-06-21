@@ -1,0 +1,10 @@
+*.o
+*.a
+*.core
+core
+qnx_dlt_log_gateway/qnx_dlt_log_gateway
+qnx_dlt_logger_client_library_app/dlt_logger_app
+qnx_dlt_logger_client_library_app/dlt_logger_client_sample
+qnx_dlt_logger_client_library_app/logger_app
+qnx_dlt_logger_client_library_app/logger_client_sample
+
